@@ -1,0 +1,23 @@
+import random
+
+options = ["rock", "paper", "scissors"]
+player_choice = random.choice(options)
+computer_choice = random.choice(options)
+
+if player_choice == computer_choice:
+    print("It's a tie!")
+elif player_choice == "rock":
+    if computer_choice == "paper":
+        print("Computer wins! Paper covers rock.")
+    else:
+        print("Player wins! Rock smashes scissors.")
+elif player_choice == "paper":
+    if computer_choice == "scissors":
+        print("Computer wins! Scissors cuts paper.")
+    else:
+        print("Player wins! Paper covers rock.")
+else:
+    if computer_choice == "rock":
+        print("Computer wins! Rock smashes scissors.")
+    else:
+        print("Player wins! Scissors cuts paper.")
